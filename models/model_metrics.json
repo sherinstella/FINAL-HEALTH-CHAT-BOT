@@ -1,0 +1,358 @@
+{
+    "Multinomial Naive Bayes": {
+        "Accuracy": 0.8336,
+        "Precision (Weighted)": 0.8366,
+        "Recall (Weighted)": 0.8336,
+        "F1-Score (Weighted)": 0.8295,
+        "F1-Score (Macro)": 0.7244,
+        "Training Time (s)": 0.013,
+        "classification_report": {
+            "Cardiovascular & Pulmonary Health": {
+                "precision": 0.8125,
+                "recall": 0.8210526315789474,
+                "f1-score": 0.8167539267015707,
+                "support": 95.0
+            },
+            "Endocrine, Digestive & Kidney Health": {
+                "precision": 0.8210526315789474,
+                "recall": 0.968944099378882,
+                "f1-score": 0.8888888888888888,
+                "support": 161.0
+            },
+            "General & Preventive Medicine": {
+                "precision": 0.9285714285714286,
+                "recall": 0.5531914893617021,
+                "f1-score": 0.6933333333333334,
+                "support": 188.0
+            },
+            "Genetics & Genomic Medicine": {
+                "precision": 0.8374205267938238,
+                "recall": 0.8908212560386474,
+                "f1-score": 0.8632958801498127,
+                "support": 1035.0
+            },
+            "Genetics & Rare Diseases": {
+                "precision": 0.8407766990291262,
+                "recall": 0.8063314711359404,
+                "f1-score": 0.8231939163498099,
+                "support": 1074.0
+            },
+            "Geriatrics & Aging Health": {
+                "precision": 0.8863636363636364,
+                "recall": 0.6842105263157895,
+                "f1-score": 0.7722772277227723,
+                "support": 57.0
+            },
+            "Infectious Diseases & Global Health": {
+                "precision": 0.375,
+                "recall": 0.1875,
+                "f1-score": 0.25,
+                "support": 16.0
+            },
+            "Infectious Diseases & National Health": {
+                "precision": 1.0,
+                "recall": 0.2,
+                "f1-score": 0.3333333333333333,
+                "support": 10.0
+            },
+            "Infectious Diseases & Public Health": {
+                "precision": 0.7,
+                "recall": 0.9655172413793104,
+                "f1-score": 0.8115942028985508,
+                "support": 58.0
+            },
+            "Neurology & Brain Health": {
+                "precision": 0.8075117370892019,
+                "recall": 0.8514851485148515,
+                "f1-score": 0.8289156626506025,
+                "support": 202.0
+            },
+            "Oncology & Cancer Care": {
+                "precision": 0.8289473684210527,
+                "recall": 0.9545454545454546,
+                "f1-score": 0.8873239436619719,
+                "support": 132.0
+            },
+            "accuracy": 0.8335535006605019,
+            "macro avg": {
+                "precision": 0.8034676388952016,
+                "recall": 0.7166908471135932,
+                "f1-score": 0.7244463923355132,
+                "support": 3028.0
+            },
+            "weighted avg": {
+                "precision": 0.8366360545049052,
+                "recall": 0.8335535006605019,
+                "f1-score": 0.8294795992171824,
+                "support": 3028.0
+            }
+        }
+    },
+    "Logistic Regression": {
+        "Accuracy": 0.8405,
+        "Precision (Weighted)": 0.8439,
+        "Recall (Weighted)": 0.8405,
+        "F1-Score (Weighted)": 0.8382,
+        "F1-Score (Macro)": 0.7743,
+        "Training Time (s)": 3.83,
+        "classification_report": {
+            "Cardiovascular & Pulmonary Health": {
+                "precision": 0.9305555555555556,
+                "recall": 0.7052631578947368,
+                "f1-score": 0.8023952095808383,
+                "support": 95.0
+            },
+            "Endocrine, Digestive & Kidney Health": {
+                "precision": 0.8764705882352941,
+                "recall": 0.9254658385093167,
+                "f1-score": 0.9003021148036254,
+                "support": 161.0
+            },
+            "General & Preventive Medicine": {
+                "precision": 0.8931297709923665,
+                "recall": 0.6223404255319149,
+                "f1-score": 0.7335423197492164,
+                "support": 188.0
+            },
+            "Genetics & Genomic Medicine": {
+                "precision": 0.8489010989010989,
+                "recall": 0.8956521739130435,
+                "f1-score": 0.8716502115655853,
+                "support": 1035.0
+            },
+            "Genetics & Rare Diseases": {
+                "precision": 0.8073555166374781,
+                "recall": 0.8584729981378026,
+                "f1-score": 0.8321299638989169,
+                "support": 1074.0
+            },
+            "Geriatrics & Aging Health": {
+                "precision": 0.8974358974358975,
+                "recall": 0.6140350877192983,
+                "f1-score": 0.7291666666666666,
+                "support": 57.0
+            },
+            "Infectious Diseases & Global Health": {
+                "precision": 0.42105263157894735,
+                "recall": 0.5,
+                "f1-score": 0.45714285714285713,
+                "support": 16.0
+            },
+            "Infectious Diseases & National Health": {
+                "precision": 0.8333333333333334,
+                "recall": 0.5,
+                "f1-score": 0.625,
+                "support": 10.0
+            },
+            "Infectious Diseases & Public Health": {
+                "precision": 0.8793103448275862,
+                "recall": 0.8793103448275862,
+                "f1-score": 0.8793103448275862,
+                "support": 58.0
+            },
+            "Neurology & Brain Health": {
+                "precision": 0.8860759493670886,
+                "recall": 0.693069306930693,
+                "f1-score": 0.7777777777777778,
+                "support": 202.0
+            },
+            "Oncology & Cancer Care": {
+                "precision": 0.8794326241134752,
+                "recall": 0.9393939393939394,
+                "f1-score": 0.9084249084249084,
+                "support": 132.0
+            },
+            "accuracy": 0.8404887714663144,
+            "macro avg": {
+                "precision": 0.8320957555434656,
+                "recall": 0.739363933896212,
+                "f1-score": 0.7742583976761798,
+                "support": 3028.0
+            },
+            "weighted avg": {
+                "precision": 0.843933907334573,
+                "recall": 0.8404887714663144,
+                "f1-score": 0.8382092722726944,
+                "support": 3028.0
+            }
+        }
+    },
+    "Linear SVC": {
+        "Accuracy": 0.8537,
+        "Precision (Weighted)": 0.8545,
+        "Recall (Weighted)": 0.8537,
+        "F1-Score (Weighted)": 0.8522,
+        "F1-Score (Macro)": 0.7955,
+        "Training Time (s)": 0.492,
+        "classification_report": {
+            "Cardiovascular & Pulmonary Health": {
+                "precision": 0.8181818181818182,
+                "recall": 0.7578947368421053,
+                "f1-score": 0.7868852459016393,
+                "support": 95.0
+            },
+            "Endocrine, Digestive & Kidney Health": {
+                "precision": 0.8620689655172413,
+                "recall": 0.9316770186335404,
+                "f1-score": 0.8955223880597015,
+                "support": 161.0
+            },
+            "General & Preventive Medicine": {
+                "precision": 0.9,
+                "recall": 0.6223404255319149,
+                "f1-score": 0.7358490566037735,
+                "support": 188.0
+            },
+            "Genetics & Genomic Medicine": {
+                "precision": 0.8667917448405253,
+                "recall": 0.8927536231884058,
+                "f1-score": 0.8795811518324608,
+                "support": 1035.0
+            },
+            "Genetics & Rare Diseases": {
+                "precision": 0.8409506398537477,
+                "recall": 0.8566108007448789,
+                "f1-score": 0.8487084870848709,
+                "support": 1074.0
+            },
+            "Geriatrics & Aging Health": {
+                "precision": 0.8148148148148148,
+                "recall": 0.7719298245614035,
+                "f1-score": 0.7927927927927928,
+                "support": 57.0
+            },
+            "Infectious Diseases & Global Health": {
+                "precision": 0.4117647058823529,
+                "recall": 0.4375,
+                "f1-score": 0.42424242424242425,
+                "support": 16.0
+            },
+            "Infectious Diseases & National Health": {
+                "precision": 0.6666666666666666,
+                "recall": 0.8,
+                "f1-score": 0.7272727272727273,
+                "support": 10.0
+            },
+            "Infectious Diseases & Public Health": {
+                "precision": 0.8852459016393442,
+                "recall": 0.9310344827586207,
+                "f1-score": 0.907563025210084,
+                "support": 58.0
+            },
+            "Neurology & Brain Health": {
+                "precision": 0.8541666666666666,
+                "recall": 0.8118811881188119,
+                "f1-score": 0.8324873096446701,
+                "support": 202.0
+            },
+            "Oncology & Cancer Care": {
+                "precision": 0.8928571428571429,
+                "recall": 0.946969696969697,
+                "f1-score": 0.9191176470588235,
+                "support": 132.0
+            },
+            "accuracy": 0.8536988110964333,
+            "macro avg": {
+                "precision": 0.8012280969927565,
+                "recall": 0.7964174361226707,
+                "f1-score": 0.7954565687003609,
+                "support": 3028.0
+            },
+            "weighted avg": {
+                "precision": 0.8545156002353161,
+                "recall": 0.8536988110964333,
+                "f1-score": 0.8522214826378779,
+                "support": 3028.0
+            }
+        }
+    },
+    "Random Forest": {
+        "Accuracy": 0.6489,
+        "Precision (Weighted)": 0.7337,
+        "Recall (Weighted)": 0.6489,
+        "F1-Score (Weighted)": 0.6125,
+        "F1-Score (Macro)": 0.3612,
+        "Training Time (s)": 1.507,
+        "classification_report": {
+            "Cardiovascular & Pulmonary Health": {
+                "precision": 0.8,
+                "recall": 0.042105263157894736,
+                "f1-score": 0.08,
+                "support": 95.0
+            },
+            "Endocrine, Digestive & Kidney Health": {
+                "precision": 1.0,
+                "recall": 0.32919254658385094,
+                "f1-score": 0.4953271028037383,
+                "support": 161.0
+            },
+            "General & Preventive Medicine": {
+                "precision": 1.0,
+                "recall": 0.11170212765957446,
+                "f1-score": 0.20095693779904306,
+                "support": 188.0
+            },
+            "Genetics & Genomic Medicine": {
+                "precision": 0.8597081930415263,
+                "recall": 0.740096618357488,
+                "f1-score": 0.7954309449636553,
+                "support": 1035.0
+            },
+            "Genetics & Rare Diseases": {
+                "precision": 0.5136698212407992,
+                "recall": 0.909683426443203,
+                "f1-score": 0.6565860215053764,
+                "support": 1074.0
+            },
+            "Geriatrics & Aging Health": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 57.0
+            },
+            "Infectious Diseases & Global Health": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 16.0
+            },
+            "Infectious Diseases & National Health": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 10.0
+            },
+            "Infectious Diseases & Public Health": {
+                "precision": 0.972972972972973,
+                "recall": 0.6206896551724138,
+                "f1-score": 0.7578947368421053,
+                "support": 58.0
+            },
+            "Neurology & Brain Health": {
+                "precision": 0.847457627118644,
+                "recall": 0.24752475247524752,
+                "f1-score": 0.3831417624521073,
+                "support": 202.0
+            },
+            "Oncology & Cancer Care": {
+                "precision": 0.9666666666666667,
+                "recall": 0.4393939393939394,
+                "f1-score": 0.6041666666666666,
+                "support": 132.0
+            },
+            "accuracy": 0.6489431968295905,
+            "macro avg": {
+                "precision": 0.6327704800946008,
+                "recall": 0.31276257538578284,
+                "f1-score": 0.36122765209388114,
+                "support": 3028.0
+            },
+            "weighted avg": {
+                "precision": 0.7337180452182946,
+                "recall": 0.6489431968295905,
+                "f1-score": 0.6125080956882256,
+                "support": 3028.0
+            }
+        }
+    }
+}

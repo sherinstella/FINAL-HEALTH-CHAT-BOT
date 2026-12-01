@@ -1,0 +1,9 @@
+{
+  "dataset_fingerprint": "e50c8a8263dbc981a465d563ad1ead1d0ee7858078311af39c7656fa8e9651cf",
+  "rows": 15145,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "max_features": 25000
+}
